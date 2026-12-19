@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <queries>
+                
+        <intent>
+                        
+            <action android:name="android.intent.action.MAIN"/>
+                    
+        </intent>
+                
+        <intent>
+                        
+            <action android:name="android.intent.action.VIEW"/>
+                    
+        </intent>
+            
+    </queries>
+    <application>
+        <provider android:authorities="com.v5ati5h.reenhance.sdkbuild.placeholder.mbcomponentlifcycleprovider" android:exported="false" android:name="com.mbridge.msdk.config.component.status.MBComponentLifecycleProvider"/>
+        <service android:exported="false" android:name="com.mbridge.msdk.config.activity.MBAdTaskWatchService" android:stopWithTask="false"/>
+        <activity android:name="com.mbridge.msdk.out.LoadingActivity"/>
+        <receiver android:exported="true" android:name="com.mbridge.msdk.foundation.same.broadcast.NetWorkChangeReceiver">
+                        
+            <intent-filter>
+                                
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+                            
+            </intent-filter>
+                    
+        </receiver>
+    </application>
+</manifest>

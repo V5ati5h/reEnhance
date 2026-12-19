@@ -1,0 +1,9 @@
+{
+  "id": "mintegral",
+  "version": "17.2.31",
+  "dexFiles": ["mintegral-1.dex"],
+  "dexSha256": ["21236b911b636daa4f18fa15b2c92a754bc686224db3254ac07b47b9ead53209"],
+  "manifestFile": "mintegral-manifest.xml",
+  "totalDexBytes": 3565792,
+  "sourceArtifacts": ["mbridge_android_sdk-17.2.31.aar"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "tapjoy",
+  "version": "14.1.0",
+  "dexFiles": ["tapjoy-1.dex"],
+  "dexSha256": ["93ff24419d54046277baf4d7d7c7ca7b47d901d9713b9ff08ed8efe5b82cc7dc"],
+  "manifestFile": "tapjoy-manifest.xml",
+  "totalDexBytes": 3476736,
+  "sourceArtifacts": ["tapjoy-android-sdk-14.1.0.aar", "play-services-ads-identifier-18.1.0.aar", "play-services-basement-18.4.0.aar", "fragment-1.1.0.aar", "viewpager-1.0.0.aar", "loader-1.0.0.aar", "activity-1.0.0.aar", "customview-1.0.0.aar", "core-1.2.0.aar", "versionedparcelable-1.1.0.aar", "collection-1.1.0.jar", "lifecycle-runtime-2.1.0.aar", "lifecycle-viewmodel-2.1.0.aar", "savedstate-1.0.0.aar", "lifecycle-livedata-2.0.0.aar", "lifecycle-livedata-core-2.0.0.aar", "core-runtime-2.0.0.aar", "core-common-2.1.0.jar", "lifecycle-common-2.1.0.jar", "annotation-jvm-1.6.0.jar", "kotlin-stdlib-1.9.20.jar", "annotations-13.0.jar"]
+}

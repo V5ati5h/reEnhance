@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.v5ati5h.reenhance.sdkbuild.placeholder" >
+
+    <uses-sdk
+        android:minSdkVersion="26"
+        android:targetSdkVersion="34" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+        </intent>
+    </queries>
+
+    <application>
+        <provider
+            android:name="com.mbridge.msdk.config.component.status.MBComponentLifecycleProvider"
+            android:authorities="com.v5ati5h.reenhance.sdkbuild.placeholder.mbcomponentlifcycleprovider"
+            android:exported="false" />
+
+        <activity
+            android:name="com.mbridge.msdk.config.activity.MBRewardVideoActivity"
+            android:configChanges="orientation|keyboard|keyboardHidden|screenSize|fontScale|locale|layoutDirection|screenLayout|smallestScreenSize|uiMode|density|navigation|touchscreen|mcc|mnc|colorMode"
+            android:exported="false"
+            android:theme="@style/mbridge_transparent_activity_style" />
+
+        <service
+            android:name="com.mbridge.msdk.config.activity.MBAdTaskWatchService"
+            android:exported="false"
+            android:stopWithTask="false" />
+
+        <activity
+            android:name="com.mbridge.msdk.activity.MBCommonActivity"
+            android:configChanges="keyboard|orientation"
+            android:exported="false"
+            android:theme="@style/mbridge_common_activity_style" />
+        <activity android:name="com.mbridge.msdk.out.LoadingActivity" />
+        <activity
+            android:name="com.mbridge.msdk.reward.player.MBRewardVideoActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize"
+            android:theme="@style/mbridge_transparent_activity_style" />
+
+        <receiver
+            android:name="com.mbridge.msdk.foundation.same.broadcast.NetWorkChangeReceiver"
+            android:exported="true" >
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+            </intent-filter>
+        </receiver>
+    </application>
+
+</manifest>
